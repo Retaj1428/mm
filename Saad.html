@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="as">
+    <head>
+        <meta charset="UTF-8">
+        <title>عيد فطر مبارك</title>
+
+        <style>
+            body{
+                background: #fff5f8;
+                font-family: Tahoma;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                margin: 0;
+                text-align: center;
+            }
+
+            .heart{
+                position: relative;
+                width: 150px;
+                height: 150px;
+                transform: rotate(-45deg);
+                background: rgb(180, 2, 2);
+                animation: beat 1s infinite;
+                margin-bottom: 40px;
+
+            }
+
+            .heart::before,
+            .heart::after{
+                content: "";
+                position: absolute;
+                width: 150px;
+                height: 150px;
+                background: rgb(180, 2, 2);
+                border-radius: 50%;
+            }
+
+            .heart::before{
+                top: -75px;
+                left: 0;
+            }
+
+            .heart::after{
+                left: 75px;
+                top: 0;
+            }
+            @keyframes beat{
+                0%{transform: scale(1) rotate(-45deg);}
+                50%{transform: scale(1.1) rotate(-45deg);}
+                100%{transform: scale(1) rotate(-45deg);}
+
+            }
+            h1{
+                margin-top: 40px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div class="heart"></div>
+
+        <h1>عيد فطر مبارك🎉</h1>
+        <h2>الله يديمك سند لنا ويطول بعمرك يا أغلى أب 🤍✨</h2>
+
+        <button onclick="showMessage()">عندي شيء لك 🔒📪....</button>
+
+        
+        <p id="secret" style="display: none; font-size:20px;margin-top: 20px;">
+            عيديتك موجوده في غرفتك ,بس بطريقتي الخاصه عشان تكون احلى من اي مرة🎁           
+        </p>
+
+
+        
+
+        <script>
+            function showMessage() {
+                document.getElementById("secret").style.display="block";
+            }
+        </script>
+
+
+    </body>
+</html>
